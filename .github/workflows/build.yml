@@ -38,3 +38,10 @@ jobs:
           name: NUX-universal
           path: app/build/outputs/apk/debug/*universal.apk
           compression-level: 0
+
+      - name: Upload arm32
+        uses: actions/upload-artifact@v4
+        with:
+          name: NUX-armeabi-v7a
+          path: app/build/outputs/apk/debug/*armeabi-v7a.apk
+          compression-level: 0
