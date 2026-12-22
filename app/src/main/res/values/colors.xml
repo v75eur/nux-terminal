@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="nux_green">#00FF41</color>
+    <color name="nux_green_dim">#008F11</color>
+    <color name="nux_text">#C8FFC8</color>
 </resources>
